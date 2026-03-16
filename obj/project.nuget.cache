@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "ZHRVRQFRElQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\arvenegasadmin\\source\\repos\\Badge.Core\\Badge.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\microsoft.ml.onnxruntime\\1.23.0\\microsoft.ml.onnxruntime.1.23.0.nupkg.sha512",
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\microsoft.ml.onnxruntime.managed\\1.23.0\\microsoft.ml.onnxruntime.managed.1.23.0.nupkg.sha512",
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\microsoft.win32.systemevents\\8.0.0\\microsoft.win32.systemevents.8.0.0.nupkg.sha512",
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\system.drawing.common\\8.0.20\\system.drawing.common.8.0.20.nupkg.sha512",
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\arvenegasadmin\\.nuget\\packages\\system.numerics.tensors\\9.0.0\\system.numerics.tensors.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

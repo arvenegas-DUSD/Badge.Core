@@ -1,0 +1,20 @@
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\bin\Debug\net8.0\Badge.Core.deps.json
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\bin\Debug\net8.0\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\bin\Debug\net8.0\Badge.Core.pdb
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\Badge.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\Badge.Core.csproj.CoreCompileInputs.cache
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\refint\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\Badge.Core.pdb
+C:\Users\arvenegasadmin\source\repos\Employee\Badge.Core\obj\Debug\net8.0\ref\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Badge.Core\bin\Debug\net8.0\Img\DUSD Logo For Badge.png
+C:\Users\arvenegasadmin\source\repos\Badge.Core\bin\Debug\net8.0\Badge.Core.deps.json
+C:\Users\arvenegasadmin\source\repos\Badge.Core\bin\Debug\net8.0\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Badge.Core\bin\Debug\net8.0\Badge.Core.pdb
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\Badge.Core.csproj.AssemblyReference.cache
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\Badge.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\Badge.Core.csproj.CoreCompileInputs.cache
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\refint\Badge.Core.dll
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\Badge.Core.pdb
+C:\Users\arvenegasadmin\source\repos\Badge.Core\obj\Debug\net8.0\ref\Badge.Core.dll
